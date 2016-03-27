@@ -30,9 +30,10 @@ The test cases for a judgement are written in a json file with the following for
 ```
 
 "timeout" and "rules" are optional.  
+If you set the timeout attribute in the test case, the global timeout will be replaced by `timeout * #TESTCASE`.
   
 For example, the following json file has two test cases. Each test case has 2 inputs and 1 output.  
-The timeout for each test case is set to 1000 ms.  
+The timeout for each test case is set to 1000 ms, and the global timeout (for a judgement) will be 2000 ms.
 
 ```
 {
